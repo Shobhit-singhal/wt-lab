@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 align="center">A JS program to find sum of elements, Min element and Max element from a Matrix</h1><hr color="red">
+    <script>
+        let m=[[10,12,34],[45,23,11],[7,3,25]]
+        document.write("<br><u><mark>MATRIX ELEMENTS</mark></u><br>")
+        let sum=0
+        let min=m[0][0]
+        let max=m[0][0]
+        for(let i=0;i<3;i++){
+            for(let j=0;j<3;j++){
+                document.write(m[i][j]+"             ")
+                sum+=m[i][j];
+                if(m[i][j]>max)max=m[i][j]
+                if(m[i][j]<min)min=m[i][j]
+            }
+            document.write("<br>");
+        }
+        document.write("<br> Sum of Element: "+sum)
+        document.write("<br> Minimum Element: "+min)
+        document.write("<br> Maximum Element: "+max)
+        
+
+    </script>
+</body>
+</html>

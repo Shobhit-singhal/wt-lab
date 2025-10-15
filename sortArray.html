@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 align="center">A JS program to Sort an Array</h1>
+    <hr color="red">
+    <script>
+        let arr=[5,4,3,6,7,1,2]
+        document.write("<br><u><mark>Before sorting:</mark></u>"+arr)
+        for(let i=0;i<arr.length;i++){
+            for(let j=i+1;j<arr.length;j++){
+                if(arr[i]>arr[j]){
+                    let t=arr[i]
+                    arr[i]=arr[j]
+                    arr[j]=t
+                }
+            }
+        }
+        document.write("<br><u><mark>After sorting:</mark></u>"+arr)
+        
+    </script>
+</body>
+</html>
